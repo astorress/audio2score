@@ -1,3 +1,5 @@
+name: audio2score
+
 services:
   audio2score:
     container_name: 'Audio2Score'
